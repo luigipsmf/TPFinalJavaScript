@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventario Taller - Proyecto Final - Ferrero Luis Miguel</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script> 
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+
+    <script defer src="js/datos_storage.js"></script> 
+    <script defer src="js/logica_app.js"></script> 
+</head>
+<body>
+    
+    <header id="header-menu">
+        <h1 id="titulo-principal">Sistema de Inventario</h1>
+        <div id="user-info-barra"></div>
+    </header>
+
+    <div id="contenedor-mensajes-app"></div> 
+
+    <main id="main-contenido">
+        <section id="area-contenido">
+            <div id="inventario-vista" class="data-section"></div>
+            <hr>
+            <div id="maquinarias-seccion" class="data-section"></div>
+            <hr>
+            <div id="sectores-seccion" class="data-section"></div>
+        </section>
+
+        <section id="form-modal-contenido" class="hidden">
+            <div id="form-contenido"></div>
+        </section>
+
+    </main>
+
+    <div id="login-modal" class="modal-visible">
+        <div class="modal-contenido-contenedor">
+            <h2>Acceso al Sistema</h2>
+            <form id="form-inicio-sesion">
+                <label for="alias-acceso">Alias:</label>
+                <input type="text" id="alias-acceso" required>
+                <label for="pass-acceso">Contraseña:</label>
+                <input type="password" id="pass-acceso" required>
+                <button type="submit">Acceder</button>
+                <p id="login-error-mensaje" class="resultado-error"></p>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

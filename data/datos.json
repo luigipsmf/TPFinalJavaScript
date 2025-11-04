@@ -1,0 +1,49 @@
+{
+    "maquinarias": [
+        {
+            "nombre": "Torno Paralelo", 
+            "marca": "Siderar", 
+            "especificaciones": "Bancada 1,2m - Potencia 3HP - tensión de servició 380V", 
+            "rubro": "Mecánica", 
+            "programaPlan": "INET - PMI", 
+            "añoCompra": 2002
+        },
+        {
+            "nombre": "Taladro de banco", 
+            "marca": "Lusqtoff", 
+            "especificaciones": "Largo de mesa 26cm - Potencia 450W - Tensión de servició 220V", 
+            "rubro": "Mecánica", 
+            "programaPlan": "INET - PMI", 
+            "añoCompra": 2011
+        },
+        {
+            "nombre": "Pantografo CNC", 
+            "marca": "Marzica Pioneer", 
+            "especificaciones": "6 routers electromandriles cerámicos de alta frecuencia en disposición de 3 + 3", 
+            "rubro": "Automatización", 
+            "programaPlan": "FANI - Ministerial", 
+            "añoCompra": 2017
+        }
+    ],
+    "sectores": [
+        {
+            "nombre": "Taller Mecánica", 
+            "subsector": "En planta", 
+            "referencia": "A25"
+        },
+        {
+            "nombre": "Taller Mecánica", 
+            "subsector": "Armario 1", 
+            "referencia": "M1"
+        },
+        {
+            "nombre": "Taller Carpintería", 
+            "subsector": "En planta", 
+            "referencia": "C1"
+        }
+    ],
+    "usuarios": [
+        {"nombre": "Luis Miguel", "añoNac": 1987, "usu": "luis123", "pass": "lu87", "privilegioagregar": true},
+        {"nombre": "Juan Gomez", "añoNac": 2000, "usu": "juan25", "pass": "ju00", "privilegioagregar": false}
+    ]
+}
